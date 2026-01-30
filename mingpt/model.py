@@ -17,7 +17,8 @@ from torch.nn import functional as F
 from mingpt.utils import CfgNode as CN
 
 # -----------------------------------------------------------------------------
-print("Conflict!!!")
+print("Making a change to this file")
+print("amended!")
 class NewGELU(nn.Module):
     """
     Implementation of the GELU activation function currently in Google BERT repo (identical to OpenAI GPT).
